@@ -40,5 +40,6 @@
 
 WHATSAPP CHANNEL 
 https://whatsapp.com/channel/0029Vb9RlCaATRShswrrYH2F
+
 GET PEARING CODE 
 https://williamsikale.gumroad.com/?_gl=1*1hbf02t*_ga*MjA0Njg3NDQwNy4xNzk4NzIzNjM5*_ga_6LJN6D94N6*czE3OTg3MjM2MzgkbzEkZzEkdDE3OTg3MjU5MzgkajYwJGwwJGgw
